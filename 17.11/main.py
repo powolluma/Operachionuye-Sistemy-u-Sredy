@@ -1,3 +1,4 @@
+#ПЕРЕПИСАННЫЙ КОД С ПРЕЗЕНТАЦИИ
 import time
 import random
 import psutil
